@@ -1,2 +1,1 @@
-![Friday Board](https://photos.google.com/album/AF1QipPhfpwWflKigXXAOuPzCiVuKZGQAI7CHjhlwg8E/photo/AF1QipPZVIQn7F7AqC3v4uw1u-t3UqwJss2aNXRccTzb)
-![Saturday Board](https://photos.google.com/album/AF1QipPhfpwWflKigXXAOuPzCiVuKZGQAI7CHjhlwg8E/photo/AF1QipNXd-11Rd1KUrEgArWtgaNpQhSYF0tg9hxDEWUp)
+![Saturday Board](https://photos.google.com/share/AF1QipODLkCOFS9hT0mgF_Eh3of2-MnZjqHCijrIA_E6rvK8f19u7o1lIUAflMnEvY94hA/photo/AF1QipNXd-11Rd1KUrEgArWtgaNpQhSYF0tg9hxDEWUp?key=MzVkeS1wQXg5eXlUc0U3V09sWXRGMTBsYlJXa2V3)
