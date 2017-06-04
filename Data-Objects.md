@@ -17,6 +17,9 @@
 ```
 {
     "_id": "1",
-    .... todo ....
+    "name": "Campaign 1",
+    "purpose": "A description of the campaign",
+    "zipcode": "19810",
+    "members_list": [...list of Member.id ]
 }
 ```
